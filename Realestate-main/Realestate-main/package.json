@@ -1,0 +1,53 @@
+{
+  "name": "real-estate-platform",
+  "version": "1.0.0",
+  "description": "A comprehensive real estate platform API similar to 99acres",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "db:init": "node src/config/initDatabase.js",
+    "db:seed": "node -e \"require('./src/config/initDatabase.js').seedDatabase()\"",
+    "db:reset": "node -e \"require('./src/config/initDatabase.js').resetDatabase()\"",
+    "test": "node test-all-apis.js",
+    "test:api": "node test-all-apis.js"
+  },
+  "keywords": [
+    "real-estate",
+    "property",
+    "api",
+    "nodejs",
+    "express",
+    "sqlite"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "joi": "^17.11.0",
+    "multer": "^1.4.5-lts.1",
+    "sharp": "^0.32.6",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5",
+    "compression": "^1.7.4",
+    "morgan": "^1.10.0",
+    "dotenv": "^16.3.1",
+    "moment": "^2.29.4",
+    "uuid": "^9.0.1",
+    "validator": "^13.11.0",
+    "sanitize-html": "^2.11.0",
+    "express-validator": "^7.0.1",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+} 
